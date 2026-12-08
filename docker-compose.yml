@@ -22,6 +22,10 @@ services:
       - "8000:8000"
     environment:
       DATABASE_URL: postgresql+psycopg://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+    volumes:
+    - ./apps/api/app:/code/app
+    - ./apps/api/migrations:/code/migrations
     depends_on:
       db:
         condition: service_healthy
