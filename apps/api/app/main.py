@@ -2,10 +2,11 @@ from fastapi import FastAPI
 from sqlalchemy import text
 
 from app.db import engine
-from app.routers import categories
+from app.routers import categories, transactions
 
 app = FastAPI(title="FinSight API")
 app.include_router(categories.router)
+app.include_router(transactions.router)
 
 
 @app.get("/health")
