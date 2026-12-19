@@ -110,8 +110,8 @@ Salary is just a transaction with `kind = income`, which keeps the model small.
 | Database | PostgreSQL 16 | ✅ |
 | ORM / migrations | SQLAlchemy 2.0, Alembic | ✅ |
 | Containers | Docker, Docker Compose | ✅ |
-| Authentication | JWT, password hashing | 🔜 |
-| Frontend | Next.js (React) | ⏳ |
+| Authentication | JWT, password hashing | ✅ |
+| Frontend | Next.js (React) | 🔜 |
 | Cloud | AWS (Lambda, S3, CloudFront, Cognito) | ⏳ |
 | Infrastructure as Code | Terraform | ⏳ |
 | CI/CD | GitHub Actions | ⏳ |
