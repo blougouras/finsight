@@ -110,8 +110,8 @@ O salário é apenas uma transação com `kind = income`, o que mantém o modelo
 | Banco de dados | PostgreSQL 16 | ✅ |
 | ORM / migrations | SQLAlchemy 2.0, Alembic | ✅ |
 | Containers | Docker, Docker Compose | ✅ |
-| Autenticação | JWT, hash de senha | 🔜 |
-| Frontend | Next.js (React) | ⏳ |
+| Autenticação | JWT, hash de senha | ✅ |
+| Frontend | Next.js (React) | 🔜 |
 | Cloud | AWS (Lambda, S3, CloudFront, Cognito) | ⏳ |
 | Infraestrutura como Código | Terraform | ⏳ |
 | CI/CD | GitHub Actions | ⏳ |
