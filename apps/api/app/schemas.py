@@ -2,7 +2,7 @@ from datetime import date, datetime
 from decimal import Decimal
 from typing import Literal
 
-from pydantic import BaseModel, ConfigDict, Field, model_validator
+from pydantic import BaseModel, ConfigDict, Field, model_validator, EmailStr
 
 # Category
 Kind = Literal["income", "expense"]
@@ -54,3 +54,19 @@ class TransactionOut(BaseModel):
     description: str | None
     occurred_on: date
     created_at: datetime
+
+class UserCreate(BaseModel):
+    email: EmailStr
+    password: str = Field(min_length=8, max_length=128)
+
+
+class UserOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: int
+    email: EmailStr
+
+
+class Token(BaseModel):
+    access_token: str
+    token_type: str
